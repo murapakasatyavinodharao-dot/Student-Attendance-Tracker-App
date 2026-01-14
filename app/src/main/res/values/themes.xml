@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.StudentAttendanceTrackerApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- Set the splash screen background color -->
+        <item name="windowSplashScreenBackground">#D7E3F7</item>
+
+        <!-- Set the splash screen icon. -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splashscreen</item>
+
+        <!-- Set the theme of the app after the splash screen. -->
+        <item name="postSplashScreenTheme">@style/Theme.StudentAttendanceTrackerApp</item>
+    </style>
+</resources>
